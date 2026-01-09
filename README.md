@@ -4,9 +4,6 @@ All Rights Reserved.
 This software is proprietary and confidential. Unauthorized copying, distribution,
 or use of this software, via any medium, is strictly prohibited.
 
-This software is provided for evaluation purposes only. Commercial use or
-redistribution without explicit written permission from the copyright holder
-
 # TripIngestion - Sistema de Ingesta de Datos de Viajes
 
 Sistema automatizado para la ingesta, procesamiento y análisis de datos de viajes vehiculares con capacidad de escalabilidad y monitoreo en tiempo real.
@@ -139,8 +136,8 @@ Operaciones por lotes para agrupamiento
 Consultas optimizadas con filtros por rangos
 Es posible escalar fácilmente a 100M+ de registros con esta estructura, con opciones futuras como particionamiento por fecha o paralelización.
 
-Consultas SQL Bonus
-Las consultas requeridas están implementadas en el endpoint /bonus-queries:
+Consultas SQL 
+Las consultas están implementadas en el endpoint /bonus-queries:
 Último datasource de las dos regiones más comunes
 Regiones donde aparece el datasource "cheap_mobile"
 También disponibles en el archivo sql/queries.sql.
